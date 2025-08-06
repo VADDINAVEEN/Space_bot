@@ -1,0 +1,10 @@
+ollama
+langchain
+langchain_community
+langchain_chroma
+langchain-ollama
+chromadb
+python-dotenv
+langsmith
+gradio
+pypdf
